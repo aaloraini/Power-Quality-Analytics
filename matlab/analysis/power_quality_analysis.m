@@ -50,6 +50,7 @@ try
     sm = thingSpeakRead(smID, 'Fields', [5 6 7 8], ... % fields [5=net_power (W),6=V_L1,7=V_L2,8=V_L3]
         'NumMinutes', windowMin, 'OutputFormat', 'matrix');
     Pnet = sm(:,1);  V = sm(:,2:4);      % V = [L1 L2 L3]
+    Pnet(abs(Pnet) > 1e5) = NaN;         % discard corrupted meter values (no household draws 100 kW)
 
     % Average phase voltage
     Vavg = mean(V, 2);

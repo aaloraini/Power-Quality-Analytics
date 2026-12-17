@@ -3,6 +3,7 @@
 An IoT analytics project for BEE3033 Data Communication & Networks at UCSI University. Two public power meters, one in Chile and one in Austria, publish their readings to ThingSpeak. Every hour a MATLAB script reads both, calculates standard power quality indicators, and stores the results in our own channel. A web page shows the results.
 
 **Live page:** https://aaloraini.com/Power-Quality-Analytics/
+
 **Our ThingSpeak channel:** [3590491](https://thingspeak.mathworks.com/channels/3590491)
 
 ## How it works
@@ -127,3 +128,4 @@ The Write API key in this repository is masked. Never commit a real key.
 
 - Aloraini Abdulhakim
 - Mohanad Baqais
+- Sayeed Fadil Ridhwan

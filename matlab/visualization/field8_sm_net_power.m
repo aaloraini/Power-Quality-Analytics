@@ -8,6 +8,7 @@ numDays = 14;
 %% Read Data 
 
 [data, time] = thingSpeakRead(readChannelID, 'Field', fieldID1, 'NumDays', numDays, 'ReadKey', readAPIKey);
+data(abs(data) > 1e4) = NaN;   % discard hours contaminated by corrupted meter values
 avgVal = mean(data, 'omitnan');
 
 %% Visualize Data 
